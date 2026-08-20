@@ -11,6 +11,19 @@ Aplicația conține:
 - un buton de trimitere;
 - un mesaj de confirmare.
 
+## Feature suplimentar
+
+Feedbackurile sunt memorate pe durata sesiunii curente. După prima trimitere,
+aplicația afișează un mini-panou cu:
+
+- numărul de feedbackuri primite;
+- media evaluărilor;
+- un grafic al notelor;
+- lista feedbackurilor trimise;
+- o animație cu baloane pentru evaluările de 5 stele.
+
+Datele sunt temporare și se șterg atunci când sesiunea aplicației este închisă.
+
 ## Instalare
 
 Deschide un terminal în folderul proiectului și instalează dependențele:
